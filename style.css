@@ -19,17 +19,47 @@
 body {
   font-family: "Manrope", sans-serif;
   background-color: var(--lightBlue);
+  display: grid;
+  place-items: center;
+  padding: 20px;
 }
 
-.card{}
+.card{
+    max-width: 420px;
+    min-width: 280px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #fff;
+}
 
-.card__image{}
+.card__image{
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    object-position: center;
+}
 
-.card__content{}
+.card__content{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--veryBlue);
+    line-height: 1.5;
+}
 
-.card__title{}
+.card__title{
+    font-size: 1.45rem;
+    font-weight: var(--weight700);
+}
 
-.card__description{}
+.card__description{
+    font-size: 0.938rem;
+}
 
 .card__footer{}
 
