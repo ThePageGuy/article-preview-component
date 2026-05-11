@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Article Preview Component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <main class="card">
+    <img src="images/drawers.jpg" alt="Green dresser with decorative items and dried plants" class="card__image">
+    <div class="card__content">
+      <h1 class="card__title">
+        Shift the overall look and feel by adding these wonderful touches to furniture in your home
+      </h1>
+      <p class="card__description">
+        Ever been in a room and felt like something was missing? Perhaps it felt slightly bare and uninviting. I’ve got some simple tips to help you make any room feel complete.
+      </p>
+      <footer class="card__footer">
+        <div class="card__author">
+          <img src="images/avatar-michelle.jpg" alt="Michelle Appleton" class="card__avatar">
+          <div class="card__meta">
+            <p class="card__name">
+              Michelle Appleton
+            </p>
+            <p class="card__date">
+              28 Jun 2020
+            </p>
+          </div>
+        </div>
+
+        <div class="card__share-menu" id="share-menu" hidden>
+          <p class="card__share-title">
+            Share
+          </p>
+          <a href="https://www.facebook.com" class="card__social-link" aria-label="Share on Facebook">
+            <img src="images/icon-facebook.svg" alt="" aria-hidden="true">
+          </a>
+          <a href="https://x.com" class="card__social-link" aria-label="Share on Twitter">
+            <img src="images/icon-twitter.svg" alt="" aria-hidden="true">
+          </a>
+          <a href="https://www.pinterest.com" class="card__social-link" aria-label="Share on Pinterest">
+            <img src="images/icon-pinterest.svg" alt="" aria-hidden="true">
+          </a>
+        </div>
+
+        <button class="card__share-button" type="button" aria-label="Share article" aria-expanded="false" aria-controls="share-menu">
+          <img src="images/icon-share.svg" alt="" aria-hidden="true" class="card__share-icon">
+        </button>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

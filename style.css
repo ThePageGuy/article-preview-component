@@ -1,0 +1,52 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --veryBlue: hsl(217, 19%, 35%);
+    --darkBlue: hsl(214, 17%, 51%);
+    --grayishBlue: hsl(212, 23%, 69%);
+    --lightBlue: hsl(210, 46%, 95%);
+
+    --weight500: 500;
+    --weight700: 700;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: var(--lightBlue);
+}
+
+.card{}
+
+.card__image{}
+
+.card__content{}
+
+.card__title{}
+
+.card__description{}
+
+.card__footer{}
+
+.card__author{}
+
+.card__avatar{}
+
+.card__meta{}
+
+.card__name{}
+
+.card__date{}
+
+.card__share-button{}
+
+.card__share-menu{}
+
+.card__share-title{}
+
+.card__social-link{}
