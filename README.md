@@ -33,7 +33,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub](https://github.com/ThePageGuy/article-preview-component)
-- Live Site URL: [Demo]()
+- Live Site URL: [Demo](https://thepageguy.github.io/article-preview-component/)
 
 ## My process
 
