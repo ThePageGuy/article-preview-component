@@ -26,11 +26,13 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](design/screencapture-127-0-0-1-5500-2026-05-12-10_23_04.png)
+
+![](design/screencapture-127-0-0-1-5500-2026-05-12-10_01_18.png)
 
 ### Links
 
-- Solution URL: [GitHub]()
+- Solution URL: [GitHub](https://github.com/ThePageGuy/article-preview-component)
 - Live Site URL: [Demo]()
 
 ## My process
@@ -46,7 +48,7 @@ Users should be able to:
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Responsiveness when included with JavaScript changes the way I should think about how to approach the project. Since for this case, I was able to make the mobile version without any problem. However the PC version, I needed AI help explaining to me how to approach it, since my CSS was not designed for the change base on screen (I meant the class that I create for my Javascript where not responsive)
 
 ### Useful resources
 
