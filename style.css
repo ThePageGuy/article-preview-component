@@ -34,6 +34,7 @@ body {
     flex-direction: column;
     gap: 12px;
     background-color: #fff;
+    box-shadow: 10px 10px 10px #0000001e;
 }
 
 .card__image{
@@ -44,39 +45,130 @@ body {
 }
 
 .card__content{
-    padding: 20px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    color: var(--veryBlue);
+    gap: 4px;
+    color: var(--grayishBlue);
     line-height: 1.5;
 }
 
 .card__title{
-    font-size: 1.45rem;
+    font-size: 1.35rem;
     font-weight: var(--weight700);
+    color: var(--veryBlue);
+    padding: 20px 32px 10px;
 }
 
 .card__description{
-    font-size: 0.938rem;
+    font-size: 1.13rem;
+    font-weight: var(--weight500);
+    padding: 10px 32px;
 }
 
-.card__footer{}
+.card__footer{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 32px;
+}
 
-.card__author{}
+.card__author{
+    align-items: center;
+    gap: 20px;
+    display: none;
+}
 
-.card__avatar{}
+.card__avatar{
+    width: 50px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
 
-.card__meta{}
+.card__name{
+    font-weight: var(--weight700);
+    color: var(--veryBlue);
+}
 
-.card__name{}
+.card__date{
+    font-weight: var(--weight500);
+    color: var(--grayishBlue);
+}
 
-.card__date{}
+.card__share-button{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--lightBlue);
+    cursor: pointer;
+}
 
-.card__share-button{}
+.card__share-menu{
+    gap: 20px;
+    align-items: center;
+    display: none;
+}
 
-.card__share-menu{}
+.card__share-title{
+    color: var(--grayishBlue);
+    font-size: 1rem;
+    font-weight: var(--weight500);
+    letter-spacing: 0.4rem;
+    text-transform: uppercase;
+}
 
-.card__share-title{}
+.card__social-link{
+    display: grid;
+    place-items: center;
+}
 
-.card__social-link{}
+.card__social-link img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.active{
+    display: flex;
+}
+
+.select{
+    background-color: var(--veryBlue);
+}
+
+@media screen and (min-width: 700px) {
+    .card{
+        max-width: 780px;
+        min-width: 640px;
+        flex-direction: row;
+    }
+    .card__image{
+        width: 40%;
+        aspect-ratio: 1;
+        object-position: 0;
+    }
+    .card__author{
+        display: flex;
+    }
+    .card__share-menu{
+        position: absolute;
+        background-color: var(--veryBlue);
+        padding: 10px 20px;
+        border-radius: 10px;
+        gap: 12px;
+        right: 100px;
+        top: 260px;
+    }
+    .card__share-title{
+        font-size: 0.7rem;
+    }
+    .card__social-link{
+        width: 12px;
+        aspect-ratio: 1;
+    }
+    .select{
+        background-color: transparent;
+    }
+}

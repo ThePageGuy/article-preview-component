@@ -21,8 +21,8 @@
       <p class="card__description">
         Ever been in a room and felt like something was missing? Perhaps it felt slightly bare and uninviting. I’ve got some simple tips to help you make any room feel complete.
       </p>
-      <footer class="card__footer">
-        <div class="card__author">
+      <footer class="card__footer" id="footer">
+        <div class="card__author active" id="author">
           <img src="images/avatar-michelle.jpg" alt="Michelle Appleton" class="card__avatar">
           <div class="card__meta">
             <p class="card__name">
@@ -34,7 +34,7 @@
           </div>
         </div>
 
-        <div class="card__share-menu" id="share-menu" hidden>
+        <div class="card__share-menu" id="share-menu">
           <p class="card__share-title">
             Share
           </p>
@@ -49,7 +49,7 @@
           </a>
         </div>
 
-        <button class="card__share-button" type="button" aria-label="Share article" aria-expanded="false" aria-controls="share-menu">
+        <button class="card__share-button" type="button" aria-label="Share article" aria-expanded="false" aria-controls="share-menu" onclick="shareMenu()">
           <img src="images/icon-share.svg" alt="" aria-hidden="true" class="card__share-icon">
         </button>
       </footer>
